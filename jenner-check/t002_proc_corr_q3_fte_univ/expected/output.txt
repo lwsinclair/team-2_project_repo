@@ -1,0 +1,12 @@
+                          Correlation analysis between Avg_Estimated_FTE and Avg_Rate_of_Univ                           
+
+   Pearson Correlation Coefficients, N = 49
+          Avg_Estimated_FTEAvg_Rate_of_Univ
+--------  --------  --------
+Avg_Estimated_FTE   1.00000   0.59501
+Avg_Rate_of_Univ   0.59501   1.00000
+   Spearman Correlation Coefficients, N = 49
+          Avg_Estimated_FTEAvg_Rate_of_Univ
+--------  --------  --------
+Avg_Estimated_FTE   1.00000   0.91380
+Avg_Rate_of_Univ   0.91380   1.00000

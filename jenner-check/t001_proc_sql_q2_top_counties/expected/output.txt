@@ -1,0 +1,18 @@
+Research Question 2 of 3: What are the top ten counties that have the highest percentage of graduates meeting UC/CSU entrance requirement out of all the students enrolled into Grade twelve?
+   Rationale: This would help identify counties with high percentage of students meeting UC/CSU entrance requirements   
+
+Research Question 2 of 3: What are the top ten counties that have the highest percentage of graduates meeting UC/CSU entrance requirement out of all the students enrolled into Grade twelve?
+   Rationale: This would help identify counties with high percentage of students meeting UC/CSU entrance requirements   
+
+Avg_Rate_of_Univ        County
+----------------  ------------
+            1.18        SIERRA
+            0.59    SANTACLARA
+            0.58         MARIN
+            0.57  SANFRANCISCO
+            0.56        ORANGE
+            0.56      SANMATEO
+            0.55   CONTRACOSTA
+            0.54       ALAMEDA
+            0.53      SANDIEGO
+            0.52    LOSANGELES

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_sql_q2_top_counties",
+  "source_file": "STAT697-01_s20-team-2_data_analysis_by_YX.sas",
+  "source_blob_sha": "5318004544a3d4cb37d116b345246f5cc39cc58a",
+  "source_commit": "3961058da3356fbaaee666773a9436ed8e52434c",
+  "tier": "real_data",
+  "notes": "Research Question 2: PROC SQL ORDER BY desc then OUTOBS=10 over a mock 49-county analytic_file_raw_checked; prints top-ten counties by Avg_Rate_of_Univ (Sierra outlier on top, matching the team's footnote)."
+}

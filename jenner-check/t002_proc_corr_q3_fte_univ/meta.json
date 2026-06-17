@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_proc_corr_q3_fte_univ",
+  "source_file": "STAT697-01_s20-team-2_data_analysis_by_YX.sas",
+  "source_blob_sha": "5318004544a3d4cb37d116b345246f5cc39cc58a",
+  "source_commit": "3961058da3356fbaaee666773a9436ed8e52434c",
+  "tier": "real_data",
+  "notes": "Research Question 3: PROC CORR PEARSON SPEARMAN on Avg_Estimated_FTE vs Avg_Rate_of_Univ over the mock analytic file; Spearman > Pearson, matching the team's footnote."
+}

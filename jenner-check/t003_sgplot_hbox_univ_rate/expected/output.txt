@@ -1,0 +1,4 @@
+                 Plots illustrating distribution of the value of Avg_Rate_of_Univ for all the counties                  
+
+
+In the plot above, apart from the Sierra county, which is a suspicious outlier, most of the counties have the value of Avg_Rate_of_Univ between 0.2 and 0.6.

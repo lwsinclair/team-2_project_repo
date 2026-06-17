@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T23:22:55.829615Z",
+  "_captured_run_id": "r_019ed7e4a9497d32987dcc55dc8e75f1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SQL",
+    "NOTE: Table q2 created",
+    "Read 49 rows"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
